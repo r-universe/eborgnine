@@ -7,6 +7,11 @@
 	url = https://github.com/eborgnine/adlaplace
 	branch = main
 	subdir = RCppAD
+[submodule "adlaplace"]
+	path = adlaplace
+	url = https://github.com/eborgnine/adlaplace
+	branch = main
+	subdir = adlaplace
 [submodule "adlaplaceExample"]
 	path = adlaplaceExample
 	url = https://github.com/eborgnine/adlaplace
