@@ -7,6 +7,10 @@
 	url = https://github.com/eborgnine/adlaplace
 	branch = main
 	subdir = RCppAD
+[submodule "RandomFields"]
+	path = RandomFields
+	url = https://github.com/eborgnine/RandomFields
+	branch = master
 [submodule "RandomFieldsUtils"]
 	path = RandomFieldsUtils
 	url = https://github.com/eborgnine/RandomFieldsUtils
