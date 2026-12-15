@@ -34,13 +34,16 @@
 	subdir = admvn
 [submodule "diseasemapping"]
 	path = diseasemapping
-	url = https://github.com/r-forge/diseasemapping
+	url = https://github.com/eborgnine/diseasemapping
+	branch = main
 	subdir = pkg/diseasemapping
 [submodule "geostatsp"]
 	path = geostatsp
-	url = https://github.com/r-forge/diseasemapping
+	url = https://github.com/eborgnine/diseasemapping
+	branch = main
 	subdir = pkg/geostatsp
 [submodule "mapmisc"]
 	path = mapmisc
-	url = https://github.com/r-forge/diseasemapping
+	url = https://github.com/eborgnine/diseasemapping
+	branch = main
 	subdir = pkg/mapmiscTerra
